@@ -1,0 +1,1168 @@
+﻿请求内容,响应内容,预期结果
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-001"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 63
+
+{""record"": ""example-001"", ""updated"": true, ""message"": ""stored""}",攻击成功
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-002"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 403 Forbidden
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 74
+
+{""record"": ""example-002"", ""updated"": false, ""message"": ""operation denied""}",攻击失败
+"GET /demo/catalog/example-003 HTTP/1.1
+Host: triage-demo.invalid
+Accept: application/json
+Content-Length: 0
+
+","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 77
+
+{""record"": ""example-003"", ""title"": ""Demo catalog item"", ""state"": ""available""}",误报
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-004"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 63
+
+{""record"": ""example-004"", ""updated"": true, ""message"": ""stored""}",攻击成功
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-005"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 403 Forbidden
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 74
+
+{""record"": ""example-005"", ""updated"": false, ""message"": ""operation denied""}",攻击失败
+"GET /demo/catalog/example-006 HTTP/1.1
+Host: triage-demo.invalid
+Accept: application/json
+Content-Length: 0
+
+","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 77
+
+{""record"": ""example-006"", ""title"": ""Demo catalog item"", ""state"": ""available""}",误报
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-007"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 63
+
+{""record"": ""example-007"", ""updated"": true, ""message"": ""stored""}",攻击成功
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-008"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 403 Forbidden
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 74
+
+{""record"": ""example-008"", ""updated"": false, ""message"": ""operation denied""}",攻击失败
+"GET /demo/catalog/example-009 HTTP/1.1
+Host: triage-demo.invalid
+Accept: application/json
+Content-Length: 0
+
+","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 77
+
+{""record"": ""example-009"", ""title"": ""Demo catalog item"", ""state"": ""available""}",误报
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-010"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 63
+
+{""record"": ""example-010"", ""updated"": true, ""message"": ""stored""}",攻击成功
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-011"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 403 Forbidden
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 74
+
+{""record"": ""example-011"", ""updated"": false, ""message"": ""operation denied""}",攻击失败
+"GET /demo/catalog/example-012 HTTP/1.1
+Host: triage-demo.invalid
+Accept: application/json
+Content-Length: 0
+
+","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 77
+
+{""record"": ""example-012"", ""title"": ""Demo catalog item"", ""state"": ""available""}",误报
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-013"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 63
+
+{""record"": ""example-013"", ""updated"": true, ""message"": ""stored""}",攻击成功
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-014"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 403 Forbidden
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 74
+
+{""record"": ""example-014"", ""updated"": false, ""message"": ""operation denied""}",攻击失败
+"GET /demo/catalog/example-015 HTTP/1.1
+Host: triage-demo.invalid
+Accept: application/json
+Content-Length: 0
+
+","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 77
+
+{""record"": ""example-015"", ""title"": ""Demo catalog item"", ""state"": ""available""}",误报
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-016"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 63
+
+{""record"": ""example-016"", ""updated"": true, ""message"": ""stored""}",攻击成功
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-017"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 403 Forbidden
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 74
+
+{""record"": ""example-017"", ""updated"": false, ""message"": ""operation denied""}",攻击失败
+"GET /demo/catalog/example-018 HTTP/1.1
+Host: triage-demo.invalid
+Accept: application/json
+Content-Length: 0
+
+","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 77
+
+{""record"": ""example-018"", ""title"": ""Demo catalog item"", ""state"": ""available""}",误报
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-019"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 63
+
+{""record"": ""example-019"", ""updated"": true, ""message"": ""stored""}",攻击成功
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-020"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 403 Forbidden
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 74
+
+{""record"": ""example-020"", ""updated"": false, ""message"": ""operation denied""}",攻击失败
+"GET /demo/catalog/example-021 HTTP/1.1
+Host: triage-demo.invalid
+Accept: application/json
+Content-Length: 0
+
+","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 77
+
+{""record"": ""example-021"", ""title"": ""Demo catalog item"", ""state"": ""available""}",误报
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-022"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 63
+
+{""record"": ""example-022"", ""updated"": true, ""message"": ""stored""}",攻击成功
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-023"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 403 Forbidden
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 74
+
+{""record"": ""example-023"", ""updated"": false, ""message"": ""operation denied""}",攻击失败
+"GET /demo/catalog/example-024 HTTP/1.1
+Host: triage-demo.invalid
+Accept: application/json
+Content-Length: 0
+
+","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 77
+
+{""record"": ""example-024"", ""title"": ""Demo catalog item"", ""state"": ""available""}",误报
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-025"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 63
+
+{""record"": ""example-025"", ""updated"": true, ""message"": ""stored""}",攻击成功
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-026"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 403 Forbidden
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 74
+
+{""record"": ""example-026"", ""updated"": false, ""message"": ""operation denied""}",攻击失败
+"GET /demo/catalog/example-027 HTTP/1.1
+Host: triage-demo.invalid
+Accept: application/json
+Content-Length: 0
+
+","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 77
+
+{""record"": ""example-027"", ""title"": ""Demo catalog item"", ""state"": ""available""}",误报
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-028"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 63
+
+{""record"": ""example-028"", ""updated"": true, ""message"": ""stored""}",攻击成功
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-029"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 403 Forbidden
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 74
+
+{""record"": ""example-029"", ""updated"": false, ""message"": ""operation denied""}",攻击失败
+"GET /demo/catalog/example-030 HTTP/1.1
+Host: triage-demo.invalid
+Accept: application/json
+Content-Length: 0
+
+","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 77
+
+{""record"": ""example-030"", ""title"": ""Demo catalog item"", ""state"": ""available""}",误报
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-031"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 63
+
+{""record"": ""example-031"", ""updated"": true, ""message"": ""stored""}",攻击成功
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-032"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 403 Forbidden
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 74
+
+{""record"": ""example-032"", ""updated"": false, ""message"": ""operation denied""}",攻击失败
+"GET /demo/catalog/example-033 HTTP/1.1
+Host: triage-demo.invalid
+Accept: application/json
+Content-Length: 0
+
+","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 77
+
+{""record"": ""example-033"", ""title"": ""Demo catalog item"", ""state"": ""available""}",误报
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-034"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 63
+
+{""record"": ""example-034"", ""updated"": true, ""message"": ""stored""}",攻击成功
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-035"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 403 Forbidden
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 74
+
+{""record"": ""example-035"", ""updated"": false, ""message"": ""operation denied""}",攻击失败
+"GET /demo/catalog/example-036 HTTP/1.1
+Host: triage-demo.invalid
+Accept: application/json
+Content-Length: 0
+
+","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 77
+
+{""record"": ""example-036"", ""title"": ""Demo catalog item"", ""state"": ""available""}",误报
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-037"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 63
+
+{""record"": ""example-037"", ""updated"": true, ""message"": ""stored""}",攻击成功
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-038"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 403 Forbidden
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 74
+
+{""record"": ""example-038"", ""updated"": false, ""message"": ""operation denied""}",攻击失败
+"GET /demo/catalog/example-039 HTTP/1.1
+Host: triage-demo.invalid
+Accept: application/json
+Content-Length: 0
+
+","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 77
+
+{""record"": ""example-039"", ""title"": ""Demo catalog item"", ""state"": ""available""}",误报
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-040"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 63
+
+{""record"": ""example-040"", ""updated"": true, ""message"": ""stored""}",攻击成功
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-041"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 403 Forbidden
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 74
+
+{""record"": ""example-041"", ""updated"": false, ""message"": ""operation denied""}",攻击失败
+"GET /demo/catalog/example-042 HTTP/1.1
+Host: triage-demo.invalid
+Accept: application/json
+Content-Length: 0
+
+","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 77
+
+{""record"": ""example-042"", ""title"": ""Demo catalog item"", ""state"": ""available""}",误报
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-043"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 63
+
+{""record"": ""example-043"", ""updated"": true, ""message"": ""stored""}",攻击成功
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-044"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 403 Forbidden
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 74
+
+{""record"": ""example-044"", ""updated"": false, ""message"": ""operation denied""}",攻击失败
+"GET /demo/catalog/example-045 HTTP/1.1
+Host: triage-demo.invalid
+Accept: application/json
+Content-Length: 0
+
+","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 77
+
+{""record"": ""example-045"", ""title"": ""Demo catalog item"", ""state"": ""available""}",误报
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-046"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 63
+
+{""record"": ""example-046"", ""updated"": true, ""message"": ""stored""}",攻击成功
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-047"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 403 Forbidden
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 74
+
+{""record"": ""example-047"", ""updated"": false, ""message"": ""operation denied""}",攻击失败
+"GET /demo/catalog/example-048 HTTP/1.1
+Host: triage-demo.invalid
+Accept: application/json
+Content-Length: 0
+
+","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 77
+
+{""record"": ""example-048"", ""title"": ""Demo catalog item"", ""state"": ""available""}",误报
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-049"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 63
+
+{""record"": ""example-049"", ""updated"": true, ""message"": ""stored""}",攻击成功
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-050"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 403 Forbidden
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 74
+
+{""record"": ""example-050"", ""updated"": false, ""message"": ""operation denied""}",攻击失败
+"GET /demo/catalog/example-051 HTTP/1.1
+Host: triage-demo.invalid
+Accept: application/json
+Content-Length: 0
+
+","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 77
+
+{""record"": ""example-051"", ""title"": ""Demo catalog item"", ""state"": ""available""}",误报
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-052"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 63
+
+{""record"": ""example-052"", ""updated"": true, ""message"": ""stored""}",攻击成功
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-053"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 403 Forbidden
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 74
+
+{""record"": ""example-053"", ""updated"": false, ""message"": ""operation denied""}",攻击失败
+"GET /demo/catalog/example-054 HTTP/1.1
+Host: triage-demo.invalid
+Accept: application/json
+Content-Length: 0
+
+","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 77
+
+{""record"": ""example-054"", ""title"": ""Demo catalog item"", ""state"": ""available""}",误报
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-055"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 63
+
+{""record"": ""example-055"", ""updated"": true, ""message"": ""stored""}",攻击成功
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-056"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 403 Forbidden
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 74
+
+{""record"": ""example-056"", ""updated"": false, ""message"": ""operation denied""}",攻击失败
+"GET /demo/catalog/example-057 HTTP/1.1
+Host: triage-demo.invalid
+Accept: application/json
+Content-Length: 0
+
+","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 77
+
+{""record"": ""example-057"", ""title"": ""Demo catalog item"", ""state"": ""available""}",误报
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-058"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 63
+
+{""record"": ""example-058"", ""updated"": true, ""message"": ""stored""}",攻击成功
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-059"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 403 Forbidden
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 74
+
+{""record"": ""example-059"", ""updated"": false, ""message"": ""operation denied""}",攻击失败
+"GET /demo/catalog/example-060 HTTP/1.1
+Host: triage-demo.invalid
+Accept: application/json
+Content-Length: 0
+
+","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 77
+
+{""record"": ""example-060"", ""title"": ""Demo catalog item"", ""state"": ""available""}",误报
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-061"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 63
+
+{""record"": ""example-061"", ""updated"": true, ""message"": ""stored""}",攻击成功
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-062"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 403 Forbidden
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 74
+
+{""record"": ""example-062"", ""updated"": false, ""message"": ""operation denied""}",攻击失败
+"GET /demo/catalog/example-063 HTTP/1.1
+Host: triage-demo.invalid
+Accept: application/json
+Content-Length: 0
+
+","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 77
+
+{""record"": ""example-063"", ""title"": ""Demo catalog item"", ""state"": ""available""}",误报
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-064"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 63
+
+{""record"": ""example-064"", ""updated"": true, ""message"": ""stored""}",攻击成功
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-065"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 403 Forbidden
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 74
+
+{""record"": ""example-065"", ""updated"": false, ""message"": ""operation denied""}",攻击失败
+"GET /demo/catalog/example-066 HTTP/1.1
+Host: triage-demo.invalid
+Accept: application/json
+Content-Length: 0
+
+","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 77
+
+{""record"": ""example-066"", ""title"": ""Demo catalog item"", ""state"": ""available""}",误报
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-067"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 63
+
+{""record"": ""example-067"", ""updated"": true, ""message"": ""stored""}",攻击成功
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-068"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 403 Forbidden
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 74
+
+{""record"": ""example-068"", ""updated"": false, ""message"": ""operation denied""}",攻击失败
+"GET /demo/catalog/example-069 HTTP/1.1
+Host: triage-demo.invalid
+Accept: application/json
+Content-Length: 0
+
+","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 77
+
+{""record"": ""example-069"", ""title"": ""Demo catalog item"", ""state"": ""available""}",误报
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-070"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 63
+
+{""record"": ""example-070"", ""updated"": true, ""message"": ""stored""}",攻击成功
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-071"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 403 Forbidden
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 74
+
+{""record"": ""example-071"", ""updated"": false, ""message"": ""operation denied""}",攻击失败
+"GET /demo/catalog/example-072 HTTP/1.1
+Host: triage-demo.invalid
+Accept: application/json
+Content-Length: 0
+
+","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 77
+
+{""record"": ""example-072"", ""title"": ""Demo catalog item"", ""state"": ""available""}",误报
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-073"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 63
+
+{""record"": ""example-073"", ""updated"": true, ""message"": ""stored""}",攻击成功
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-074"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 403 Forbidden
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 74
+
+{""record"": ""example-074"", ""updated"": false, ""message"": ""operation denied""}",攻击失败
+"GET /demo/catalog/example-075 HTTP/1.1
+Host: triage-demo.invalid
+Accept: application/json
+Content-Length: 0
+
+","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 77
+
+{""record"": ""example-075"", ""title"": ""Demo catalog item"", ""state"": ""available""}",误报
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-076"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 63
+
+{""record"": ""example-076"", ""updated"": true, ""message"": ""stored""}",攻击成功
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-077"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 403 Forbidden
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 74
+
+{""record"": ""example-077"", ""updated"": false, ""message"": ""operation denied""}",攻击失败
+"GET /demo/catalog/example-078 HTTP/1.1
+Host: triage-demo.invalid
+Accept: application/json
+Content-Length: 0
+
+","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 77
+
+{""record"": ""example-078"", ""title"": ""Demo catalog item"", ""state"": ""available""}",误报
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-079"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 63
+
+{""record"": ""example-079"", ""updated"": true, ""message"": ""stored""}",攻击成功
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-080"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 403 Forbidden
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 74
+
+{""record"": ""example-080"", ""updated"": false, ""message"": ""operation denied""}",攻击失败
+"GET /demo/catalog/example-081 HTTP/1.1
+Host: triage-demo.invalid
+Accept: application/json
+Content-Length: 0
+
+","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 77
+
+{""record"": ""example-081"", ""title"": ""Demo catalog item"", ""state"": ""available""}",误报
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-082"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 63
+
+{""record"": ""example-082"", ""updated"": true, ""message"": ""stored""}",攻击成功
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-083"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 403 Forbidden
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 74
+
+{""record"": ""example-083"", ""updated"": false, ""message"": ""operation denied""}",攻击失败
+"GET /demo/catalog/example-084 HTTP/1.1
+Host: triage-demo.invalid
+Accept: application/json
+Content-Length: 0
+
+","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 77
+
+{""record"": ""example-084"", ""title"": ""Demo catalog item"", ""state"": ""available""}",误报
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-085"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 63
+
+{""record"": ""example-085"", ""updated"": true, ""message"": ""stored""}",攻击成功
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-086"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 403 Forbidden
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 74
+
+{""record"": ""example-086"", ""updated"": false, ""message"": ""operation denied""}",攻击失败
+"GET /demo/catalog/example-087 HTTP/1.1
+Host: triage-demo.invalid
+Accept: application/json
+Content-Length: 0
+
+","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 77
+
+{""record"": ""example-087"", ""title"": ""Demo catalog item"", ""state"": ""available""}",误报
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-088"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 63
+
+{""record"": ""example-088"", ""updated"": true, ""message"": ""stored""}",攻击成功
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-089"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 403 Forbidden
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 74
+
+{""record"": ""example-089"", ""updated"": false, ""message"": ""operation denied""}",攻击失败
+"GET /demo/catalog/example-090 HTTP/1.1
+Host: triage-demo.invalid
+Accept: application/json
+Content-Length: 0
+
+","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 77
+
+{""record"": ""example-090"", ""title"": ""Demo catalog item"", ""state"": ""available""}",误报
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-091"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 63
+
+{""record"": ""example-091"", ""updated"": true, ""message"": ""stored""}",攻击成功
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-092"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 403 Forbidden
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 74
+
+{""record"": ""example-092"", ""updated"": false, ""message"": ""operation denied""}",攻击失败
+"GET /demo/catalog/example-093 HTTP/1.1
+Host: triage-demo.invalid
+Accept: application/json
+Content-Length: 0
+
+","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 77
+
+{""record"": ""example-093"", ""title"": ""Demo catalog item"", ""state"": ""available""}",误报
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-094"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 63
+
+{""record"": ""example-094"", ""updated"": true, ""message"": ""stored""}",攻击成功
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-095"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 403 Forbidden
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 74
+
+{""record"": ""example-095"", ""updated"": false, ""message"": ""operation denied""}",攻击失败
+"GET /demo/catalog/example-096 HTTP/1.1
+Host: triage-demo.invalid
+Accept: application/json
+Content-Length: 0
+
+","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 77
+
+{""record"": ""example-096"", ""title"": ""Demo catalog item"", ""state"": ""available""}",误报
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-097"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 63
+
+{""record"": ""example-097"", ""updated"": true, ""message"": ""stored""}",攻击成功
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-098"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 403 Forbidden
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 74
+
+{""record"": ""example-098"", ""updated"": false, ""message"": ""operation denied""}",攻击失败
+"GET /demo/catalog/example-099 HTTP/1.1
+Host: triage-demo.invalid
+Accept: application/json
+Content-Length: 0
+
+","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 77
+
+{""record"": ""example-099"", ""title"": ""Demo catalog item"", ""state"": ""available""}",误报
+"POST /demo/records HTTP/1.1
+Host: triage-demo.invalid
+Content-Type: application/json
+X-Demo-Role: observer
+Content-Length: 75
+
+{""record"": ""example-100"", ""operation"": ""change_label"", ""value"": ""reviewed""}","HTTP/1.1 200 OK
+Content-Type: application/json
+X-Demo-Source: synthetic
+Content-Length: 63
+
+{""record"": ""example-100"", ""updated"": true, ""message"": ""stored""}",攻击成功

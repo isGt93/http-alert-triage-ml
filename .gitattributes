@@ -1,0 +1,4 @@
+*.py text eol=lf
+*.md text eol=lf
+*.npz binary
+examples/test100.csv -text
